@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "jsx": "preserve",
+    "strict": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "noUncheckedIndexedAccess": true,
+    "baseUrl": ".",
+    "paths": {
+      "@proagency/config/*": ["config/src/*"],
+      "@proagency/server/*": ["server/src/*"],
+      "@proagency/billing/*": ["billing/src/*"],
+      "@proagency/automation/*": ["automation/src/*"],
+      "@proagency/chatbot/*": ["chatbot/src/*"],
+      "@proagency/emails/*": ["emails/src/*"],
+      "@proagency/analytics/*": ["analytics/src/*"]
+    }
+  }
+}
+

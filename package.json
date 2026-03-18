@@ -1,0 +1,29 @@
+{
+  "name": "proagency-saas-crm",
+  "private": true,
+  "workspaces": [
+    "client",
+    "admin",
+    "webhooks",
+    "server",
+    "billing",
+    "automation",
+    "chatbot",
+    "emails",
+    "analytics",
+    "config",
+    "scripts"
+  ],
+  "scripts": {
+    "dev": "npm run dev -ws --if-present",
+    "build": "npm run build -ws --if-present",
+    "lint": "npm run lint -ws --if-present",
+    "typecheck": "npm run typecheck -ws --if-present"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@next/swc-win32-x64-msvc": "^14.2.33"
+  }
+}

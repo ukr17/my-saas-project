@@ -1,0 +1,24 @@
+{
+  "name": "@proagency/billing",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@proagency/config": "0.1.0",
+    "@proagency/automation": "0.1.0",
+    "@proagency/server": "0.1.0",
+    "razorpay": "^2.9.6",
+    "stripe": "^18.4.0",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
+

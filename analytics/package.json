@@ -1,0 +1,20 @@
+{
+  "name": "@proagency/analytics",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "scripts": {
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@proagency/server": "0.1.0",
+    "zod": "^4.1.5"
+  },
+  "devDependencies": {
+    "typescript": "^5"
+  }
+}
+

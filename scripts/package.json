@@ -1,0 +1,20 @@
+{
+  "name": "@proagency/scripts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "seed:plans": "node --loader ts-node/esm src/seedPlans.ts"
+  },
+  "dependencies": {
+    "@proagency/config": "0.1.0",
+    "@proagency/billing": "0.1.0",
+    "@proagency/server": "0.1.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5"
+  }
+}
+
